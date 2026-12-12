@@ -251,6 +251,10 @@ h1 {
   text-decoration: underline;
 }
 
+.profile-link-icon {
+  vertical-align: -0.15em;
+}
+
 .news,
 .research {
   margin-top: 2.6rem;
@@ -297,7 +301,7 @@ h1 {
 }
 
 .research-intro {
-  margin: 0 0 1rem;
+  margin: 0 0 1.45rem;
   color: var(--secondary);
 }
 
@@ -314,6 +318,10 @@ h1 {
 .contribution-note + .research-category {
   margin-top: 1.7rem;
   line-height: 1.15;
+}
+
+.research-intro + .contribution-note + .research-category {
+  margin-top: 1.25rem;
 }
 
 .research-category + .paper {
