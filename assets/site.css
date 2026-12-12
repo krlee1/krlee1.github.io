@@ -116,7 +116,7 @@ a:focus-visible,
   margin-bottom: 0.6rem;
 }
 
-.page--publications h1 {
+.page--research h1 {
   margin-bottom: 1rem;
 }
 
@@ -189,6 +189,11 @@ h1,
 }
 
 h1 strong {
+  font-weight: 700;
+}
+
+.page--cv h1,
+.page--research h1 {
   font-weight: 700;
 }
 
