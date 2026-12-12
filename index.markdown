@@ -2,7 +2,7 @@
 layout: page
 ---
 
-<header class="profile">
+<header id="about" class="profile">
   <div class="profile-info">
     {% assign given_name = site.title | split: ' ' | first %}
     <h1><strong>{{ given_name | escape }}</strong> {{ site.title | remove_first: given_name | strip | escape }}</h1>
@@ -24,12 +24,12 @@ layout: page
   <h2 id="research">Research</h2>
   <p class="research-intro">
     My research focuses on making AI models faster and less computationally demanding.
-    Building on my work on accelerating and quantizing diffusion models, I am now exploring how to improve the efficiency of large language models (LLMs).
+    Building on my work on accelerating and quantizing diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs.
   </p>
 
   <h3 class="research-category">Efficient AI</h3>
 
-  <article class="paper paper-highlight">
+  <article class="paper">
     <h4>Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers</h4>
     <p class="authors">Wongi Jeong*, <strong>Kyungryeol Lee*</strong>, Hoigi Seo, Se Young Chun (*co-first)</p>
     <p class="venue"><em>Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026 <strong class="highlight">Highlight</strong></p>
