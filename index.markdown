@@ -52,8 +52,8 @@ nav: about
 <section class="research" aria-labelledby="research">
   <h2 id="research">Research</h2>
   <p class="research-intro">
-    My research focuses on making AI models faster and less computationally demanding.
-    Building on my work on accelerating diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs.
+    My research focuses on making AI models faster and more practical to deploy with limited computational resources.
+    Building on my work to accelerate diffusion models and vision transformers, I am exploring how agentic LLMs can use less computation as they plan, reason, and act over many steps.
   </p>
 {% include research-papers.html category_heading="h3" paper_heading="h4" %}
 </section>
