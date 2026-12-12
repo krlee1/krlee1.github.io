@@ -7,7 +7,7 @@ nav: about
   <div class="profile-info">
     <h1>{% include site-name.html %}</h1>
     <p class="bio">
-      Hi! 👋 I am a second-year MS/PhD integrated student in <a href="https://ece.snu.ac.kr/">Electrical and Computer Engineering</a> at <a href="https://www.snu.ac.kr/index.html">Seoul National University</a>.
+      Hi! 👋 I am a third-year MS/PhD integrated student in <a href="https://ece.snu.ac.kr/">Electrical and Computer Engineering</a> at <a href="https://www.snu.ac.kr/index.html">Seoul National University</a>.
       I work under the supervision of Professor <a href="https://icl.snu.ac.kr/">Se Young Chun</a>.
     </p>
     <nav class="profile-links" aria-label="Contact and profiles">

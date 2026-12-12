@@ -204,6 +204,7 @@ h1 {
 #research {
   scroll-margin-top: 4.5rem;
   font-size: 1.55rem;
+  font-weight: 700;
   border-bottom: 2px solid var(--border);
   margin: 0 0 1rem;
   padding-bottom: 0.6rem;
@@ -265,12 +266,28 @@ h1 {
   margin: 0.6rem 0 0;
 }
 
-.paper-links a {
+.paper-links a,
+.paper-badge {
   display: inline-block;
   padding: 0.15rem 0.65rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.3rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
   font-size: 0.875rem;
+}
+
+.paper-links a {
+  border-color: var(--accent);
+}
+
+.paper-badge {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.paper-badge-highlight {
+  background: #f4cd58;
+  color: #352606;
 }
 
 .paper-links a:hover {
