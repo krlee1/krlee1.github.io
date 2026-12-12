@@ -10,6 +10,11 @@ nav: about
       Hi! 👋 I am a third-year MS/PhD integrated student in <a href="https://ece.snu.ac.kr/">Electrical and Computer Engineering</a> at <a href="https://www.snu.ac.kr/index.html">Seoul National University</a>.
       I work under the supervision of Professor <a href="https://icl.snu.ac.kr/">Se Young Chun</a>.
     </p>
+    <p class="research-keywords">
+      <strong>Research Keywords</strong>
+      <span>Efficient AI</span>
+      <span>Safety AI</span>
+    </p>
     <nav class="profile-links" aria-label="Contact and profiles">
       <a href="mailto:{{ site.email }}"><span aria-hidden="true">✉️</span> Email</a>
       <a href="https://scholar.google.co.kr/citations?user=Xei6FKcAAAAJ"><span aria-hidden="true">🎓</span> Google Scholar</a>
@@ -20,27 +25,29 @@ nav: about
   <img class="profile-photo" src="{{ '/profile_3.jpg' | relative_url }}" alt="Kyungryeol Lee" width="180" height="180">
 </header>
 
+{% comment %}
 <section class="news" aria-labelledby="news">
   <h2 id="news">News</h2>
   <ul class="news-list">
     <li>
       <time datetime="2026-04">04/2026</time>
-      <p>Our paper “<strong>Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers</strong>” was accepted to <strong>CVPR 2026 as a Highlight</strong>.</p>
+      <p>Our paper “Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers” was accepted to <strong>CVPR 2026 as a Highlight</strong>.</p>
     </li>
     <li>
       <time datetime="2026-03">03/2026</time>
-      <p>Our paper “<strong>Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models</strong>” was accepted to the <strong>CVPR 2026 Workshop on Machine Unlearning for Vision</strong>.</p>
+      <p>Our paper “Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models” was accepted to <strong>CVPR 2026 Workshop MUV</strong>.</p>
     </li>
     <li>
       <time datetime="2025-08">08/2025</time>
-      <p>Our paper “<strong>Robust Watermarks for Audio Diffusion Models by Quadrature Amplitude Modulation</strong>” was accepted for publication in <strong>Pattern Recognition Letters</strong>.</p>
+      <p>Our paper “Robust Watermarks for Audio Diffusion Models by Quadrature Amplitude Modulation” was accepted for publication in <strong>Pattern Recognition Letters</strong>.</p>
     </li>
     <li>
       <time datetime="2025-02">02/2025</time>
-      <p>Our paper “<strong>Efficient Personalization of Quantized Diffusion Model without Backpropagation</strong>” was accepted to <strong>CVPR 2025</strong>.</p>
+      <p>Our paper “Efficient Personalization of Quantized Diffusion Model without Backpropagation” was accepted to <strong>CVPR 2025</strong>.</p>
     </li>
   </ul>
 </section>
+{% endcomment %}
 
 <section class="research" aria-labelledby="research">
   <h2 id="research">Research</h2>
