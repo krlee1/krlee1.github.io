@@ -20,6 +20,28 @@ nav: about
   <img class="profile-photo" src="{{ '/profile_3.jpg' | relative_url }}" alt="Kyungryeol Lee" width="180" height="180">
 </header>
 
+<section class="news" aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul class="news-list">
+    <li>
+      <time datetime="2026-04">04/2026</time>
+      <p>Our paper “<strong>Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers</strong>” was accepted to <strong>CVPR 2026 as a Highlight</strong>.</p>
+    </li>
+    <li>
+      <time datetime="2026-03">03/2026</time>
+      <p>Our paper “<strong>Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models</strong>” was accepted to the <strong>CVPR 2026 Workshop on Machine Unlearning for Vision</strong>.</p>
+    </li>
+    <li>
+      <time datetime="2025-08">08/2025</time>
+      <p>Our paper “<strong>Robust Watermarks for Audio Diffusion Models by Quadrature Amplitude Modulation</strong>” was accepted for publication in <strong>Pattern Recognition Letters</strong>.</p>
+    </li>
+    <li>
+      <time datetime="2025-02">02/2025</time>
+      <p>Our paper “<strong>Efficient Personalization of Quantized Diffusion Model without Backpropagation</strong>” was accepted to <strong>CVPR 2025</strong>.</p>
+    </li>
+  </ul>
+</section>
+
 <section class="research" aria-labelledby="research">
   <h2 id="research">Research</h2>
   <p class="research-intro">
