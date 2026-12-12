@@ -55,7 +55,5 @@ nav: about
     My research focuses on making AI models faster and less computationally demanding.
     Building on my work on accelerating and quantizing diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs.
   </p>
-  <small class="contribution-note">* indicates equal contribution.</small>
-
 {% include publications.html category_heading="h3" paper_heading="h4" %}
 </section>
