@@ -7,7 +7,20 @@
   --accent-soft: #f0eaf7;
   --border: #e3dde6;
   --featured: #fff8e2;
-  --display-font: 'Playfair Display', Georgia, serif;
+  --on-accent: #fff;
+  --display-font: Roboto, system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #1c1920;
+  --text: #f5f0f8;
+  --secondary: #cec5d5;
+  --accent: #d2b6fb;
+  --accent-soft: #352847;
+  --border: #4c4255;
+  --featured: #382e21;
+  --on-accent: #251837;
 }
 
 * {
@@ -26,15 +39,41 @@ a {
   text-underline-offset: 0.2em;
 }
 
-a:focus-visible {
+a:focus-visible,
+.theme-toggle:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
 .page {
+  position: relative;
   max-width: 52rem;
   margin-inline: auto;
   padding: 2.75rem 1.5rem 3.5rem;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 0.75rem;
+  right: 1.5rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--accent);
+  font: 1.25rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--accent-soft);
+}
+
+.theme-toggle[aria-pressed="false"] .theme-sun,
+.theme-toggle[aria-pressed="true"] .theme-moon {
+  display: none;
 }
 
 .profile {
@@ -47,7 +86,12 @@ a:focus-visible {
 h1,
 h2 {
   font-family: var(--display-font);
+  font-weight: 300;
   line-height: 1.2;
+}
+
+h1 strong {
+  font-weight: 700;
 }
 
 h1 {
@@ -68,34 +112,6 @@ h1 {
   object-fit: cover;
   border: 3px solid var(--border);
   border-radius: 50%;
-}
-
-.interests {
-  font-size: 0.95rem;
-  margin-bottom: 0.85rem;
-}
-
-.interests ul {
-  list-style: none;
-  padding: 0;
-  margin: 0.3rem 0 0;
-}
-
-.interests li + li {
-  margin-top: 0.3rem;
-}
-
-.interests li strong {
-  display: inline-block;
-  padding: 0 0.6rem;
-  border-radius: 1rem;
-  color: var(--accent);
-  background: var(--accent-soft);
-}
-
-.interests li span {
-  margin-inline-start: 0.25rem;
-  color: var(--secondary);
 }
 
 .profile-links,
@@ -127,10 +143,19 @@ h2 {
   padding-bottom: 0.6rem;
 }
 
-.year {
-  margin: 1.15rem 0 0.45rem;
+.research-intro {
+  margin: 0 0 1.35rem;
+  color: var(--secondary);
+}
+
+.research-category {
+  margin: 1.25rem 0 0.45rem;
   color: var(--accent);
-  font-size: 1rem;
+  font-size: 1.15rem;
+}
+
+.research-category + .paper:not(.paper-highlight) {
+  padding-top: 0.35rem;
 }
 
 .paper {
@@ -190,12 +215,16 @@ h2 {
 
 .paper-links a:hover {
   background: var(--accent);
-  color: white;
+  color: var(--on-accent);
 }
 
 @media (max-width: 38rem) {
   .page {
     padding: 1.75rem 1.15rem 2.75rem;
+  }
+
+  .theme-toggle {
+    right: 1.15rem;
   }
 
   .profile {
