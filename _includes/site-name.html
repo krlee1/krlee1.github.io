@@ -1,0 +1,2 @@
+{%- assign given_name = site.title | split: ' ' | first -%}
+<strong>{{ given_name | escape }}</strong> {{ site.title | remove_first: given_name | strip | escape }}

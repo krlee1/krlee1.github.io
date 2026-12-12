@@ -1,11 +1,11 @@
 ---
 layout: page
+nav: about
 ---
 
 <header id="about" class="profile">
   <div class="profile-info">
-    {% assign given_name = site.title | split: ' ' | first %}
-    <h1><strong>{{ given_name | escape }}</strong> {{ site.title | remove_first: given_name | strip | escape }}</h1>
+    <h1>{% include site-name.html %}</h1>
     <p class="bio">
       Hi! 👋 I am a second-year MS/PhD integrated student in <a href="https://ece.snu.ac.kr/">Electrical and Computer Engineering</a> at <a href="https://www.snu.ac.kr/index.html">Seoul National University</a>.
       I work under the supervision of Professor <a href="https://icl.snu.ac.kr/">Se Young Chun</a>.
@@ -27,49 +27,5 @@ layout: page
     Building on my work on accelerating and quantizing diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs.
   </p>
 
-  <h3 class="research-category">Efficient AI</h3>
-
-  <article class="paper">
-    <h4>Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers</h4>
-    <p class="authors">Wongi Jeong*, <strong>Kyungryeol Lee*</strong>, Hoigi Seo, Se Young Chun (*co-first)</p>
-    <p class="venue"><em>Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026 <strong class="highlight">Highlight</strong></p>
-    <ul class="paper-links">
-      <li><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Mixed-Resolution_Latent_Upsampling_for_Spatially_Accelerated_Diffusion_Transformers_CVPR_2026_paper.html">Paper</a></li>
-      <li><a href="https://arxiv.org/abs/2507.08422">arXiv</a></li>
-      <li><a href="https://ignoww.github.io/RALU_project/">Project</a></li>
-      <li><a href="https://github.com/ignoww/RALU">Code</a></li>
-    </ul>
-  </article>
-
-  <article class="paper">
-    <h4>Efficient Personalization of Quantized Diffusion Model without Backpropagation</h4>
-    <p class="authors">Hoigi Seo*, Wongi Jeong*, <strong>Kyungryeol Lee</strong>, Se Young Chun (*co-first)</p>
-    <p class="venue"><em>Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2025</p>
-    <ul class="paper-links">
-      <li><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Seo_Efficient_Personalization_of_Quantized_Diffusion_Model_without_Backpropagation_CVPR_2025_paper.html">Paper</a></li>
-      <li><a href="https://arxiv.org/abs/2503.14868">arXiv</a></li>
-      <li><a href="https://ignoww.github.io/ZOODiP_project/">Project</a></li>
-      <li><a href="https://github.com/ignoww/ZOODiP">Code</a></li>
-    </ul>
-  </article>
-
-  <h3 class="research-category">Safety AI</h3>
-
-  <article class="paper">
-    <h4>Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models</h4>
-    <p class="authors"><strong>Kyungryeol Lee*</strong>, Kyeonghyun Lee*, Seongmin Hong*, Byung Hyun Lee, Se Young Chun (*co-first)</p>
-    <p class="venue"><em>CVPR Workshop on Machine Unlearning for Vision</em>, 2026</p>
-    <ul class="paper-links">
-      <li><a href="https://arxiv.org/abs/2603.10445">arXiv</a></li>
-    </ul>
-  </article>
-
-  <article class="paper">
-    <h4>Robust Watermarks for Audio Diffusion Models by Quadrature Amplitude Modulation</h4>
-    <p class="authors"><strong>Kyungryeol Lee*</strong>, Seongmin Hong*, Se Young Chun (*co-first)</p>
-    <p class="venue"><em>Pattern Recognition Letters</em>, 2025</p>
-    <ul class="paper-links">
-      <li><a href="https://www.sciencedirect.com/science/article/pii/S0167865525003083">Paper</a></li>
-    </ul>
-  </article>
+{% include publications.html category_heading="h3" paper_heading="h4" %}
 </section>
