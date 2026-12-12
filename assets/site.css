@@ -110,9 +110,19 @@ a:focus-visible,
   max-width: none;
 }
 
-.page--cv h1,
+.page--cv h1 {
+  margin-bottom: 0.6rem;
+}
+
 .page--publications h1 {
   margin-bottom: 1.5rem;
+}
+
+.cv-intro,
+.contribution-note {
+  margin: 0;
+  color: var(--secondary);
+  font-size: 0.9rem;
 }
 
 .cv-download {
@@ -279,7 +289,7 @@ h1 {
 }
 
 .research-intro {
-  margin: 0 0 1.35rem;
+  margin: 0 0 0.65rem;
   color: var(--secondary);
 }
 
