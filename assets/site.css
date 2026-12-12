@@ -136,7 +136,7 @@ a:focus-visible,
 
 .contribution-note {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.85rem;
 }
 
 .cv-download {
@@ -303,8 +303,17 @@ h1 {
 }
 
 .research-intro {
-  margin: 0 0 0.65rem;
+  margin: 0 0 1rem;
   color: var(--secondary);
+}
+
+.research-intro + .contribution-note {
+  display: block;
+  line-height: 1.15;
+}
+
+.research > .contribution-note + .research-category {
+  margin-top: 0.15rem;
 }
 
 .research-category {
