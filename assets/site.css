@@ -3,6 +3,7 @@
   --background: #faf9f6;
   --text: #28242d;
   --secondary: #56515c;
+  --muted: #736d78;
   --accent: #604090;
   --border: #e3dde6;
   --nav-background: #fff;
@@ -16,6 +17,7 @@
   --background: #1c1920;
   --text: #f5f0f8;
   --secondary: #cec5d5;
+  --muted: #a99fb0;
   --accent: #d2b6fb;
   --border: #4c4255;
   --nav-background: #1d1d20;
@@ -114,15 +116,27 @@ a:focus-visible,
   margin-bottom: 0.6rem;
 }
 
-.page--publications h1 {
+.publications-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.65rem;
   margin-bottom: 1.5rem;
 }
 
-.cv-intro,
-.contribution-note {
+.publications-heading h1 {
+  margin: 0;
+}
+
+.cv-intro {
   margin: 0;
   color: var(--secondary);
   font-size: 0.9rem;
+}
+
+.contribution-note {
+  color: var(--muted);
+  font-size: 0.75rem;
 }
 
 .cv-download {

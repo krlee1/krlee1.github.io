@@ -53,7 +53,7 @@ nav: about
   <h2 id="research">Research</h2>
   <p class="research-intro">
     My research focuses on making AI models faster and less computationally demanding.
-    Building on my work on accelerating and quantizing diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs.
+    Building on my work on accelerating and quantizing diffusion models and vision transformers, I am now exploring how to improve the efficiency of agentic LLMs. <small class="contribution-note">* indicates equal contribution.</small>
   </p>
 
 {% include publications.html category_heading="h3" paper_heading="h4" %}
