@@ -19,7 +19,7 @@ nav: about
       <a href="mailto:{{ site.email }}"><span aria-hidden="true">✉️</span> Email</a>
       <a href="https://scholar.google.co.kr/citations?user=Xei6FKcAAAAJ"><span aria-hidden="true">🎓</span> Google Scholar</a>
       <a href="https://www.linkedin.com/in/kyungryeol-lee-60b999335/"><img class="profile-link-icon" src="{{ '/assets/linkedin-in.png' | relative_url }}" alt="" width="21" height="18"> LinkedIn</a>
-      <a href="{{ '/CV_krlee.pdf' | relative_url }}"><span aria-hidden="true">📑</span> CV</a>
+      <a href="{{ '/CV_krlee.pdf' | relative_url }}?v={{ site.time | date: '%s' }}"><span aria-hidden="true">📑</span> CV</a>
     </nav>
   </div>
   <img class="profile-photo" src="{{ '/profile_3.jpg' | relative_url }}" alt="Kyungryeol Lee" width="180" height="180">

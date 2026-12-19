@@ -5,9 +5,10 @@ nav: cv
 permalink: /cv/
 ---
 
+{% capture cv_url %}{{ '/CV_krlee.pdf' | relative_url }}?v={{ site.time | date: '%s' }}{% endcapture %}
 <h1>CV</h1>
 <p class="cv-intro">My curriculum vitae. You can view it below or download the PDF.</p>
-<p class="cv-download"><a href="{{ '/CV_krlee.pdf' | relative_url }}" download>Download PDF</a></p>
-<object class="cv-preview" data="{{ '/CV_krlee.pdf' | relative_url }}" type="application/pdf" aria-label="Kyungryeol Lee’s CV">
-  <p><a href="{{ '/CV_krlee.pdf' | relative_url }}">Open the CV PDF</a></p>
+<p class="cv-download"><a href="{{ cv_url }}" download>Download PDF</a></p>
+<object class="cv-preview" data="{{ cv_url }}" type="application/pdf" aria-label="Kyungryeol Lee’s CV">
+  <p><a href="{{ cv_url }}">Open the CV PDF</a></p>
 </object>
